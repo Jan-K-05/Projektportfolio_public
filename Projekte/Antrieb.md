@@ -6,7 +6,7 @@
 
 Im CAD-Labor bestand die Aufgabe darin, einen Antrieb nach Vorgaben zusammenzubauen und sein Innenleben in einer technischen Zeichnung darzustellen.
 
-**Mein Beitrag** · Ich habe die Baugruppe eigenständig in SolidWorks zusammengesetzt und die Zeichnungen für den Zusammenbau und das Gehäuse erstellt.
+**Mein Beitrag** · Ich habe die Baugruppe eigenständig in SolidWorks zusammengesetzt und die Zeichnungen für den Zusammenbau und das Gehäuse, nach einem fertigen Modell, erstellt.
 
 ## Umsetzung
 
