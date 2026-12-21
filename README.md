@@ -2,8 +2,6 @@
 
 **Automatisierungstechnik an der TH Wildau**
 
-Ich konstruiere Bauteile, programmiere Steuerungen und entwickle Elektronik für eigene Projekte. Hier zeige ich vier Hochschulprojekte und zwei Eigenentwicklungen.
-
 <p align="center">
   <a href="Projekte/Antrieb.md"><img width="48%" src="Bilder/vorschau-cad.png" alt="Antrieb im Schnitt – SolidWorks · Technisches Zeichnen"></a>
   <a href="Projekte/Roboterzelle.md"><img width="48%" src="Bilder/vorschau-ciros.png" alt="Roboter und Handhabung – CIROS Studio · Simulation"></a>
