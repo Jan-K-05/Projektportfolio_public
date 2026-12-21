@@ -6,7 +6,7 @@
 
 Für eine Übung in Montage- und Handhabungstechnik habe ich einen fiktiven Transportweg entworfen. Ziel war, dass drei Roboter Werkstücke aufnehmen, übergeben und an der vorgesehenen Stelle ablegen.
 
-**Mein Beitrag** · Ich habe das Szenario selbst entwickelt, die Anlage in CIROS Studio aufgebaut und die Roboterbewegungen und Abläufe programmiert.
+**Mein Beitrag** · Ich habe das Szenario selbst entwickelt, die Anlage in CIROS Studio aufgebaut und die Roboterbewegungen und Abläufe in MELFA BASIC V programmiert.
 
 ## Umsetzung
 
