@@ -17,8 +17,6 @@ Drei Lichtschranken erfassen das Werkstück am Eingang, in der Mitte und am Ausg
 
 Im Automatikbetrieb lösen die Sensorsignale die nächsten Schritte aus. Im manuellen Betrieb wartet die Steuerung an den markierten Übergängen zusätzlich auf die Starttaste.
 
-**Legende** · LS = Lichtschranke · ML = Meldeleuchte · Q1 und Q2 = Leuchtenausgänge
-
 [![Schrittkette der MPS6 mit Lichtschranken, Messung und Werkstückübergabe](../Bilder/mps6-ablaufplan.png)](../Bilder/mps6-ablaufplan.png)
 
 </details>
