@@ -10,6 +10,7 @@
 | [Dual-Slope-Wandler](Fuellstandsmessung.md) | Füllstandsmessung mit Simulink und Simscape Electrical | [PDF](../Fuellstandsmessung.pdf) |
 | [Funkgateway](Funkgateway.md) | ESP32-S3, Funkanbindung und Gehäusekonstruktion | [PDF](../Funkgateway.pdf) |
 | [Bewässerungssteuerung](Bewaesserungssteuerung.md) | Schaltung, Leiterplatte und Zeitsteuerung für acht Zonen | [PDF](../Bewaesserungssteuerung.pdf) |
+| [Homeserver](Homeserver.md) | Home Assistant OS und Mosquitto als Zentrale für Funkgateway und Bewässerung | [PDF](../Homeserver.pdf) |
 
 ## Weitere Unterlagen zur Bewässerungssteuerung
 

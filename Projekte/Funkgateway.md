@@ -1,4 +1,4 @@
-[← Alle Projekte](../README.md)　 /　 05 von 06　 /　 Eigenentwicklung　 /　 [PDF öffnen](../Funkgateway.pdf)
+[← Alle Projekte](../README.md)　 /　 05 von 07　 /　 Eigenentwicklung　 /　 [PDF öffnen](../Funkgateway.pdf)
 
 # Funkgateway
 
@@ -18,7 +18,7 @@ Das Unterteil misst 85 × 38 × 27 mm. Ich habe die Platine so angeordnet, dass 
 
 1. Ein Shelly-BLU-Kontakt sendet seinen Zustand per Bluetooth. Das Gateway empfängt die Funktelegramme, ohne für jeden Kontakt eine dauerhafte Verbindung aufzubauen.
 2. Die Firmware liest unterstützte BTHome-Daten aus. Neben dem Öffnungszustand können dazu Batteriestand und Helligkeit gehören.
-3. Über Ethernet gelangen die Meldungen zum lokalen MQTT-Broker. Home Assistant ordnet sie dem jeweiligen Fenster zu und zeigt den Zustand im Grundriss an. Dort sind auch die Benachrichtigungsregeln hinterlegt.
+3. Über Ethernet gelangen die Meldungen zum MQTT-Broker auf meinem [Homeserver](Homeserver.md). Home Assistant ordnet sie dem jeweiligen Fenster zu und zeigt den Zustand im Grundriss an. Dort sind auch die Benachrichtigungsregeln hinterlegt.
 
 <details>
 <summary>Netzwerkaufbau anzeigen</summary>

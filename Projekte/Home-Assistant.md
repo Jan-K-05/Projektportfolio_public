@@ -4,7 +4,7 @@
 
 ## Systemarchitektur
 
-Home Assistant läuft auf einem lokalen Server. Der Bewässerungs-ESP32 verbindet sich derzeit per WLAN und MQTT mit dem Broker. Über MQTT-Discovery werden die Ventile und Sensorwerte als Entitäten in Home Assistant eingebunden.
+Home Assistant und der MQTT-Broker Mosquitto laufen auf meinem [Homeserver](Homeserver.md). Der Bewässerungs-ESP32 verbindet sich derzeit per WLAN und MQTT mit dem Broker. Über MQTT-Discovery werden die Ventile und Sensorwerte als Entitäten in Home Assistant eingebunden.
 
 ## Umgesetzte Konfiguration
 

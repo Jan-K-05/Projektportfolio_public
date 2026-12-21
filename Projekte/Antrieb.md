@@ -1,4 +1,4 @@
-[← Alle Projekte](../README.md)　 /　 01 von 06　 /　 Hochschulprojekt　 /　 [PDF öffnen](../Antrieb.pdf)
+[← Alle Projekte](../README.md)　 /　 01 von 07　 /　 Hochschulprojekt　 /　 [PDF öffnen](../Antrieb.pdf)
 
 # Antrieb im Schnitt
 
@@ -35,4 +35,4 @@ Die Übungen entstanden mit der SolidWorks-Lehrversion. Ein Beispiel für einen 
 
 ---
 
-[← Bewässerungssteuerung](Bewaesserungssteuerung.md)　 ·　 [Übersicht](../README.md)　 ·　 [Roboter und Handhabung →](Roboterzelle.md)
+[← Homeserver](Homeserver.md)　 ·　 [Übersicht](../README.md)　 ·　 [Roboter und Handhabung →](Roboterzelle.md)

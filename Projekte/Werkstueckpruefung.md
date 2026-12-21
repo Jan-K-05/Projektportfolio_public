@@ -1,4 +1,4 @@
-[← Alle Projekte](../README.md)　 /　 03 von 06　 /　 Hochschulprojekt　 /　 [PDF öffnen](../Werkstueckpruefung.pdf)
+[← Alle Projekte](../README.md)　 /　 03 von 07　 /　 Hochschulprojekt　 /　 [PDF öffnen](../Werkstueckpruefung.pdf)
 
 # Werkstückprüfung
 

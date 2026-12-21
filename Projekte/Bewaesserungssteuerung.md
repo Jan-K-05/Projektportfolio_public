@@ -1,4 +1,4 @@
-[← Alle Projekte](../README.md)　 /　 06 von 06　 /　 Eigenentwicklung　 /　 [PDF öffnen](../Bewaesserungssteuerung.pdf)
+[← Alle Projekte](../README.md)　 /　 06 von 07　 /　 Eigenentwicklung　 /　 [PDF öffnen](../Bewaesserungssteuerung.pdf)
 
 # Bewässerungssteuerung
 
@@ -12,7 +12,7 @@ Für meinen Garten möchte ich bis zu acht Bewässerungszonen unabhängig vonein
 
 <img src="../Bilder/bewaesserung-pcb.png" alt="Teilbestückte Platine mit ESP32 und einer Ventilstufe" width="370">
 
-Der ESP32 schaltet die Magnetventile über acht vorgesehene MOSFET-Stufen. Home Assistant verwaltet die Zeitpläne und übermittelt Schaltbefehle per MQTT. Für die Überwachung habe ich Anschlüsse für Regen-, Temperatur- und Durchflusssensoren vorgesehen.
+Der ESP32 schaltet die Magnetventile über acht vorgesehene MOSFET-Stufen. Auf meinem [Homeserver](Homeserver.md) verwaltet Home Assistant die Zeitpläne und übermittelt Schaltbefehle per MQTT. Für die Überwachung habe ich Anschlüsse für Regen-, Temperatur- und Durchflusssensoren vorgesehen.
 
 ### Test der Zeitsteuerung
 
@@ -111,4 +111,4 @@ Die folgenden Erweiterungen sind für weitere Entwicklungsschritte vorgesehen. S
 
 ---
 
-[← Funkgateway](Funkgateway.md)　 ·　 [Übersicht](../README.md)　 ·　 [Antrieb im Schnitt →](Antrieb.md)
+[← Funkgateway](Funkgateway.md)　 ·　 [Übersicht](../README.md)　 ·　 [Homeserver →](Homeserver.md)
